@@ -8,6 +8,9 @@
         "jimi-global.com"
       ],
       "domain_regex": [
+      ],
+      "ip_cidr": [
+        "172.65.223.145/32"
       ]
     }
   ]
