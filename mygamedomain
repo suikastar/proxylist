@@ -7,10 +7,7 @@
       "domain_suffix": [    
         "jimi-global.com"
       ],
-      "domain_regex": [],
-      "port": [
-        2001
-      ]
+      "domain_regex": []
     }
   ]
 }
