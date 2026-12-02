@@ -4,14 +4,13 @@
     {
       "domain": [],
       "domain_keyword": [],
-      "domain_suffix": [
-        "jimi-global.com"
-      ],
-      "domain_regex": [
-      ],
+      "domain_suffix": [],
+      "domain_regex": [],
       "ip_cidr": [
-        "172.65.223.145/32",
-        "172.65.228.237/32"
+        "172.65.0.0/16"
+      ],
+      "port": [
+        2001
       ]
     }
   ]
